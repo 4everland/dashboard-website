@@ -173,7 +173,6 @@ export default {
         "BUCKET",
         "GATEWAY",
         "RPC",
-        "RAAS",
         "AIRPC",
         "RESOURCE",
         "MEMBER",
