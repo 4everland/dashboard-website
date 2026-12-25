@@ -17,12 +17,6 @@
           <span class="name">Continue with GitHub</span>
         </div>
       </div>
-      <div class="wallet-item" @click="onTelegram">
-        <div class="wallet-item-name">
-          <img src="@/assets/imgs/telegram.svg" alt="" />
-          <span class="name">Continue with Telegram</span>
-        </div>
-      </div>
     </div>
 
     <v-dialog v-model="gitOverlay" width="500">
@@ -156,17 +150,6 @@ export default {
       } catch (error) {
         console.log(error);
       }
-    },
-    onTelegram() {
-      // location.href = "/tg.html?uid=1";
-      location.href = this.$inDev
-        ? "https://hb.4everland.app/tg.html?uid=1"
-        : "https://dashboard.4everland.org/tg.html?uid=1";
-      // window.open(
-      //   "https://hb.4everland.app//tg.html?uid=1",
-      //   "Telegram",
-      //   "width=500,height=500,toolbar=no,menubar=no,scrollbars=no, resizable=no,location=no, status=no"
-      // );
     },
     onVerify(name) {
       this.walletName = name;
